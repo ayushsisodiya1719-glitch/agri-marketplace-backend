@@ -29,7 +29,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/agri-marketplace-backend.git
+git clone https://github.com/ayyushxh/agri-marketplace-backend.git
 
 # 2. Install dependencies
 npm install
